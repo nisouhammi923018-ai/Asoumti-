@@ -4,9 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>إلى حبيبتي أسماء | ذكرياتنا</title>
-  <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
-  <!-- Google Fonts: Tajawal, Amiri & Aref Ruqaa -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Aref+Ruqaa:wght@400;700&family=Tajawal:wght@300;400;500;700;800&display=swap" rel="stylesheet" />
@@ -16,32 +14,10 @@
       theme: {
         extend: {
           colors: {
-            blush: {
-              50: '#fff5f7',
-              100: '#ffe4ea',
-              200: '#fecdd9',
-              300: '#fda4ba',
-              400: '#fb7195',
-              500: '#e84a76',
-              600: '#d12e5d',
-            },
-            cream: {
-              50: '#fffdfb',
-              100: '#fdf7f0',
-              200: '#f8ece0',
-              300: '#eedbc8',
-            },
-            burgundy: {
-              600: '#8a1c3b',
-              700: '#6e142d',
-              800: '#540e22',
-              900: '#3d0918',
-            },
-            gold: {
-              300: '#e6c88a',
-              400: '#d4af63',
-              500: '#b89143',
-            },
+            blush: { 50: '#fff5f7', 100: '#ffe4ea', 200: '#fecdd9', 300: '#fda4ba', 400: '#fb7195', 500: '#e84a76', 600: '#d12e5d' },
+            cream: { 50: '#fffdfb', 100: '#fdf7f0', 200: '#f8ece0', 300: '#eedbc8' },
+            burgundy: { 600: '#8a1c3b', 700: '#6e142d', 800: '#540e22', 900: '#3d0918' },
+            gold: { 300: '#e6c88a', 400: '#d4af63', 500: '#b89143' },
           },
           fontFamily: {
             sans: ['Tajawal', 'sans-serif'],
@@ -54,10 +30,7 @@
   </script>
 
   <style>
-    html {
-      scroll-behavior: smooth;
-    }
-
+    html { scroll-behavior: smooth; }
     body {
       font-family: 'Tajawal', sans-serif;
       background: linear-gradient(180deg, #fff5f7 0%, #fdf7f0 50%, #ffe4ea 100%);
@@ -65,227 +38,63 @@
       overflow-x: hidden;
       min-height: 100vh;
     }
-
-    /* Floating soft hearts background */
-    .hearts-container {
-      position: fixed;
-      inset: 0;
-      pointer-events: none;
-      overflow: hidden;
-      z-index: 0;
-    }
-
-    .floating-heart {
-      position: absolute;
-      bottom: -40px;
-      color: rgba(138, 28, 59, 0.18);
-      animation: floatUp linear infinite;
-      user-select: none;
-    }
-
+    .hearts-container { position: fixed; inset: 0; pointer-events: none; overflow: hidden; z-index: 0; }
+    .floating-heart { position: absolute; bottom: -40px; color: rgba(138, 28, 59, 0.18); animation: floatUp linear infinite; user-select: none; }
     @keyframes floatUp {
-      0% {
-        transform: translateY(0) translateX(0) rotate(0deg) scale(0.8);
-        opacity: 0;
-      }
-      15% {
-        opacity: 0.75;
-      }
-      85% {
-        opacity: 0.5;
-      }
-      100% {
-        transform: translateY(-110vh) translateX(28px) rotate(22deg) scale(1.15);
-        opacity: 0;
-      }
+      0% { transform: translateY(0) translateX(0) rotate(0deg) scale(0.8); opacity: 0; }
+      15% { opacity: 0.75; }
+      85% { opacity: 0.5; }
+      100% { transform: translateY(-110vh) translateX(28px) rotate(22deg) scale(1.15); opacity: 0; }
     }
-
-    /* Sealed Envelope Opening Screen */
-    .envelope-wrapper {
-      perspective: 1200px;
-    }
-
     .envelope {
-      position: relative;
-      width: min(92vw, 390px);
-      height: 255px;
-      background: linear-gradient(145deg, #f9ede2, #f2dfd0);
-      border-radius: 14px;
-      box-shadow:
-        0 25px 50px -12px rgba(84, 14, 34, 0.25),
-        0 8px 20px rgba(84, 14, 34, 0.1),
-        inset 0 0 0 1px rgba(212, 175, 99, 0.45);
+      position: relative; width: min(92vw, 390px); height: 255px;
+      background: linear-gradient(145deg, #f9ede2, #f2dfd0); border-radius: 14px;
+      box-shadow: 0 25px 50px -12px rgba(84, 14, 34, 0.25), inset 0 0 0 1px rgba(212, 175, 99, 0.45);
       transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
     }
-
-    .envelope:hover {
-      transform: translateY(-6px);
-    }
-
     .envelope-letter {
-      position: absolute;
-      left: 50%;
-      bottom: 14px;
-      transform: translateX(-50%);
-      width: 88%;
-      height: 82%;
-      background: #fffdfb;
-      border-radius: 10px;
-      border: 1px solid rgba(212, 175, 99, 0.4);
-      box-shadow: 0 4px 14px rgba(84, 14, 34, 0.12);
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      text-align: center;
-      padding: 1rem;
-      z-index: 2;
+      position: absolute; left: 50%; bottom: 14px; transform: translateX(-50%);
+      width: 88%; height: 82%; background: #fffdfb; border-radius: 10px;
+      border: 1px solid rgba(212, 175, 99, 0.4); display: flex; flex-direction: column;
+      align-items: center; justify-content: center; text-align: center; padding: 1rem; z-index: 2;
       transition: transform 0.9s cubic-bezier(0.22, 1, 0.36, 1);
     }
-
-    .envelope-front {
-      position: absolute;
-      inset: 0;
-      z-index: 3;
-      border-radius: 14px;
-      overflow: hidden;
-      pointer-events: none;
-    }
-
-    .envelope-left {
-      position: absolute;
-      inset: 0;
-      background: linear-gradient(120deg, #f7e4d8, #ecd3c5);
-      clip-path: polygon(0 0, 52% 52%, 0 100%);
-    }
-
-    .envelope-right {
-      position: absolute;
-      inset: 0;
-      background: linear-gradient(240deg, #f4dfd2, #e8cbbd);
-      clip-path: polygon(100% 0, 48% 52%, 100% 100%);
-    }
-
-    .envelope-bottom {
-      position: absolute;
-      inset: 0;
-      background: linear-gradient(0deg, #f8e9dc, #edd5c5);
-      clip-path: polygon(0 100%, 50% 48%, 100% 100%);
-      filter: drop-shadow(0 -2px 6px rgba(84, 14, 34, 0.08));
-    }
-
+    .envelope-front { position: absolute; inset: 0; z-index: 3; border-radius: 14px; overflow: hidden; pointer-events: none; }
+    .envelope-left { position: absolute; inset: 0; background: linear-gradient(120deg, #f7e4d8, #ecd3c5); clip-path: polygon(0 0, 52% 52%, 0 100%); }
+    .envelope-right { position: absolute; inset: 0; background: linear-gradient(240deg, #f4dfd2, #e8cbbd); clip-path: polygon(100% 0, 48% 52%, 100% 100%); }
+    .envelope-bottom { position: absolute; inset: 0; background: linear-gradient(0deg, #f8e9dc, #edd5c5); clip-path: polygon(0 100%, 50% 48%, 100% 100%); }
     .envelope-flap {
-      position: absolute;
-      top: 0;
-      left: 0;
-      width: 100%;
-      height: 58%;
-      background: linear-gradient(180deg, #faeee4, #eed4c3);
-      clip-path: polygon(0 0, 100% 0, 50% 100%);
-      transform-origin: top center;
-      transition: transform 0.8s cubic-bezier(0.4, 0, 0.2, 1);
-      z-index: 4;
-      filter: drop-shadow(0 6px 10px rgba(84, 14, 34, 0.14));
-      border-top-left-radius: 14px;
-      border-top-right-radius: 14px;
+      position: absolute; top: 0; left: 0; width: 100%; height: 58%;
+      background: linear-gradient(180deg, #faeee4, #eed4c3); clip-path: polygon(0 0, 100% 0, 50% 100%);
+      transform-origin: top center; transition: transform 0.8s cubic-bezier(0.4, 0, 0.2, 1); z-index: 4;
     }
-
-    /* Burgundy Wax Seal */
     .wax-seal {
-      position: absolute;
-      top: 52%;
-      left: 50%;
-      transform: translate(-50%, -50%);
-      width: 72px;
-      height: 72px;
-      border-radius: 50%;
+      position: absolute; top: 52%; left: 50%; transform: translate(-50%, -50%);
+      width: 72px; height: 72px; border-radius: 50%;
       background: radial-gradient(circle at 35% 30%, #a82449, #6e142d 65%, #3d0918 100%);
-      box-shadow:
-        0 8px 20px rgba(61, 9, 24, 0.45),
-        inset 0 2px 4px rgba(255, 228, 234, 0.3),
-        inset 0 -4px 8px rgba(0, 0, 0, 0.35);
-      border: 2.5px solid rgba(212, 175, 99, 0.65);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      z-index: 5;
-      cursor: pointer;
-      transition: transform 0.35s ease, opacity 0.4s ease;
+      border: 2.5px solid rgba(212, 175, 99, 0.65); display: flex; align-items: center; justify-content: center;
+      z-index: 5; cursor: pointer; transition: transform 0.35s ease, opacity 0.4s ease;
     }
-
-    .wax-seal:hover {
-      transform: translate(-50%, -50%) scale(1.08);
-    }
-
-    .envelope.is-open .envelope-flap {
-      transform: rotateX(180deg);
-      z-index: 1;
-    }
-
-    .envelope.is-open .wax-seal {
-      opacity: 0;
-      transform: translate(-50%, -50%) scale(0.35);
-      pointer-events: none;
-    }
-
-    .envelope.is-open .envelope-letter {
-      transform: translate(-50%, -58%);
-      z-index: 4;
-    }
-
-    /* Letter paper texture */
+    .envelope.is-open .envelope-flap { transform: rotateX(180deg); z-index: 1; }
+    .envelope.is-open .wax-seal { opacity: 0; transform: translate(-50%, -50%) scale(0.35); pointer-events: none; }
+    .envelope.is-open .envelope-letter { transform: translate(-50%, -58%); z-index: 4; }
     .letter-paper {
       background-color: #fffdfb;
-      background-image:
-        radial-gradient(rgba(138, 28, 59, 0.04) 1px, transparent 0),
-        linear-gradient(180deg, rgba(255, 245, 247, 0.5), rgba(253, 247, 240, 0.75));
+      background-image: radial-gradient(rgba(138, 28, 59, 0.04) 1px, transparent 0), linear-gradient(180deg, rgba(255, 245, 247, 0.5), rgba(253, 247, 240, 0.75));
       background-size: 20px 20px, 100% 100%;
     }
-
-    /* Smooth section reveal */
-    .fade-up {
-      opacity: 0;
-      transform: translateY(22px);
-      transition: opacity 0.8s ease, transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
-    }
-
-    .fade-up.visible {
-      opacity: 1;
-      transform: translateY(0);
-    }
-
-    #lightbox {
-      transition: opacity 0.3s ease;
-    }
-
-    /* Equalizer bars */
-    .eq-bar {
-      width: 3px;
-      border-radius: 999px;
-      background-color: #8a1c3b;
-      animation: bounceEq 0.9s ease-in-out infinite alternate;
-      animation-play-state: paused;
-    }
-    .playing .eq-bar {
-      animation-play-state: running;
-    }
+    .fade-up { opacity: 0; transform: translateY(22px); transition: opacity 0.8s ease, transform 0.8s cubic-bezier(0.22, 1, 0.36, 1); }
+    .fade-up.visible { opacity: 1; transform: translateY(0); }
+    .eq-bar { width: 3px; border-radius: 999px; background-color: #8a1c3b; animation: bounceEq 0.9s ease-in-out infinite alternate; animation-play-state: paused; }
+    .playing .eq-bar { animation-play-state: running; }
     .eq-bar:nth-child(2) { animation-delay: 0.2s; }
     .eq-bar:nth-child(3) { animation-delay: 0.4s; }
-
-    @keyframes bounceEq {
-      0% { height: 5px; }
-      100% { height: 18px; }
-    }
+    @keyframes bounceEq { 0% { height: 5px; } 100% { height: 18px; } }
   </style>
 </head>
 <body class="antialiased selection:bg-blush-200 selection:text-burgundy-800">
-
-  <!-- Background Floating Hearts -->
   <div class="hearts-container" id="heartsContainer" aria-hidden="true"></div>
 
-  <!-- ==========================================
-       1. Opening Screen (Sealed Envelope)
-       ========================================== -->
   <section id="openingScreen" class="fixed inset-0 z-50 flex flex-col items-center justify-center px-4 bg-gradient-to-b from-blush-50 via-cream-100 to-blush-100 transition-opacity duration-700">
     <div class="text-center mb-10">
       <p class="text-sm sm:text-base font-medium tracking-wide text-gold-500 mb-2">✦ رسالة خاصة ✦</p>
@@ -294,236 +103,223 @@
 
     <div class="envelope-wrapper mb-10">
       <div class="envelope" id="envelopeBox" role="button" tabindex="0" aria-label="افتح الظرف">
-        <!-- Peeking Letter -->
         <div class="envelope-letter">
           <span class="text-2xl mb-1" aria-hidden="true">💌</span>
           <p class="font-calligraphy text-2xl text-burgundy-800" id="previewName">إلى حبيبتي أسماء</p>
           <p class="text-xs text-burgundy-600 mt-1">منذ 7 نوفمبر 2025</p>
         </div>
-
-        <!-- Front Flaps -->
         <div class="envelope-front">
           <div class="envelope-left"></div>
           <div class="envelope-right"></div>
           <div class="envelope-bottom"></div>
         </div>
-
-        <!-- Top Flap -->
         <div class="envelope-flap"></div>
-
-        <!-- Burgundy Wax Seal -->
         <div class="wax-seal" id="waxSeal" title="اضغط لفتح الظرف">
-          <svg class="w-8 h-8 text-gold-300 drop-shadow" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+          <svg class="w-8 h-8 text-gold-300" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
             <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
           </svg>
         </div>
       </div>
     </div>
 
-    <button id="openGiftBtn" type="button" class="group relative inline-flex items-center gap-2.5 px-8 py-3.5 rounded-full bg-gradient-to-l from-burgundy-800 to-burgundy-600 text-cream-50 font-bold text-base shadow-lg shadow-burgundy-900/25 border border-gold-400/50 hover:shadow-xl hover:-translate-y-0.5 active:translate-y-0 transition-all duration-300 cursor-pointer">
+    <button id="openGiftBtn" type="button" class="inline-flex items-center gap-2.5 px-8 py-3.5 rounded-full bg-gradient-to-l from-burgundy-800 to-burgundy-600 text-cream-50 font-bold text-base shadow-lg border border-gold-400/50 cursor-pointer">
       <span>افتح الهدية</span>
-      <svg class="w-5 h-5 text-gold-300 transition-transform duration-300 group-hover:scale-110" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-        <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
-      </svg>
     </button>
-
-    <p class="text-xs text-burgundy-800/60 mt-5">اضغط على الختم الشمعي أو الزر أعلاه</p>
   </section>
 
-  <!-- ==========================================
-       Main Gift Content
-       ========================================== -->
   <main id="mainContent" class="relative z-10 hidden pb-28">
-    <!-- Hero Header -->
     <header class="pt-14 pb-10 px-4 text-center max-w-3xl mx-auto fade-up">
-      <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/80 backdrop-blur border border-gold-300/60 text-burgundy-700 text-sm font-medium shadow-sm mb-5">
-        <svg class="w-4 h-4 text-gold-500" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-          <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
-        </svg>
-        <span>حكايتنا معًا</span>
-      </div>
-      <h2 id="heroTitle" class="font-calligraphy text-5xl sm:text-6xl md:text-7xl text-burgundy-800 leading-tight mb-4">
+      <h2 id="heroTitle" class="font-calligraphy text-5xl sm:text-6xl text-burgundy-800 leading-tight mb-4">
         إلى حبيبتي <span class="text-burgundy-600">أسماء</span>
       </h2>
-      <p id="heroSubtitle" class="text-base sm:text-lg text-burgundy-800/80 max-w-xl mx-auto leading-relaxed">
-        صنعت لك هذه المساحة الصغيرة لتكون بيتًا لذكرياتنا، ضحكاتنا، وكل لحظة جميلة تجمعنا منذ أول يوم.
+      <p class="text-base sm:text-lg text-burgundy-800/80 max-w-xl mx-auto leading-relaxed">
+        صنعت لك هذه المساحة الصغيرة لتكون بيتًا لذكرياتنا وكل لحظة جميلة تجمعنا.
       </p>
     </header>
 
-    <!-- ==========================================
-         2. Live Counter (Years / Months / Days / Hours / Minutes / Seconds)
-         ========================================== -->
     <section class="px-4 py-6 max-w-4xl mx-auto fade-up">
-      <div class="bg-white/85 backdrop-blur-md rounded-3xl p-6 sm:p-8 shadow-xl shadow-burgundy-900/5 border border-gold-300/50 text-center">
-        <h3 class="font-serif text-2xl sm:text-3xl font-bold text-burgundy-800 mb-1">منذ تعارفنا في 7 نوفمبر 2025</h3>
-        <p class="text-sm text-gold-500 mb-6 font-medium">✦ وكل لحظة معك هي أجمل ما في عمري ✦</p>
-
+      <div class="bg-white/85 backdrop-blur-md rounded-3xl p-6 sm:p-8 shadow-xl border border-gold-300/50 text-center">
+        <h3 class="font-serif text-2xl sm:text-3xl font-bold text-burgundy-800 mb-6">منذ تعارفنا في 7 نوفمبر 2025</h3>
         <div class="grid grid-cols-3 sm:grid-cols-6 gap-2.5 sm:gap-3" dir="ltr">
-          <div class="bg-blush-50/90 border border-blush-200/70 rounded-2xl p-3 sm:p-4">
-            <div id="countYears" class="text-2xl sm:text-3xl font-extrabold text-burgundy-700 tabular-nums">0</div>
-            <div class="text-xs font-medium text-burgundy-800/80 mt-1" dir="rtl">سنة</div>
-          </div>
-          <div class="bg-blush-50/90 border border-blush-200/70 rounded-2xl p-3 sm:p-4">
-            <div id="countMonths" class="text-2xl sm:text-3xl font-extrabold text-burgundy-700 tabular-nums">0</div>
-            <div class="text-xs font-medium text-burgundy-800/80 mt-1" dir="rtl">شهر</div>
-          </div>
-          <div class="bg-blush-50/90 border border-blush-200/70 rounded-2xl p-3 sm:p-4">
-            <div id="countDays" class="text-2xl sm:text-3xl font-extrabold text-burgundy-700 tabular-nums">0</div>
-            <div class="text-xs font-medium text-burgundy-800/80 mt-1" dir="rtl">يوم</div>
-          </div>
-          <div class="bg-cream-100/90 border border-gold-300/50 rounded-2xl p-3 sm:p-4">
-            <div id="countHours" class="text-2xl sm:text-3xl font-extrabold text-burgundy-600 tabular-nums">00</div>
-            <div class="text-xs font-medium text-burgundy-800/80 mt-1" dir="rtl">ساعة</div>
-          </div>
-          <div class="bg-cream-100/90 border border-gold-300/50 rounded-2xl p-3 sm:p-4">
-            <div id="countMinutes" class="text-2xl sm:text-3xl font-extrabold text-burgundy-600 tabular-nums">00</div>
-            <div class="text-xs font-medium text-burgundy-800/80 mt-1" dir="rtl">دقيقة</div>
-          </div>
-          <div class="bg-cream-100/90 border border-gold-300/50 rounded-2xl p-3 sm:p-4">
-            <div id="countSeconds" class="text-2xl sm:text-3xl font-extrabold text-burgundy-600 tabular-nums">00</div>
-            <div class="text-xs font-medium text-burgundy-800/80 mt-1" dir="rtl">ثانية</div>
-          </div>
+          <div class="bg-blush-50 rounded-2xl p-3"><div id="countYears" class="text-2xl font-extrabold text-burgundy-700">0</div><div class="text-xs" dir="rtl">سنة</div></div>
+          <div class="bg-blush-50 rounded-2xl p-3"><div id="countMonths" class="text-2xl font-extrabold text-burgundy-700">0</div><div class="text-xs" dir="rtl">شهر</div></div>
+          <div class="bg-blush-50 rounded-2xl p-3"><div id="countDays" class="text-2xl font-extrabold text-burgundy-700">0</div><div class="text-xs" dir="rtl">يوم</div></div>
+          <div class="bg-cream-100 rounded-2xl p-3"><div id="countHours" class="text-2xl font-extrabold text-burgundy-600">00</div><div class="text-xs" dir="rtl">ساعة</div></div>
+          <div class="bg-cream-100 rounded-2xl p-3"><div id="countMinutes" class="text-2xl font-extrabold text-burgundy-600">00</div><div class="text-xs" dir="rtl">دقيقة</div></div>
+          <div class="bg-cream-100 rounded-2xl p-3"><div id="countSeconds" class="text-2xl font-extrabold text-burgundy-600">00</div><div class="text-xs" dir="rtl">ثانية</div></div>
         </div>
       </div>
     </section>
 
-    <!-- ==========================================
-         3. Romantic Letter Section
-         ========================================== -->
     <section class="px-4 py-10 max-w-3xl mx-auto fade-up">
-      <div class="relative letter-paper rounded-3xl p-7 sm:p-10 md:p-12 shadow-xl shadow-burgundy-900/10 border border-gold-300/60">
-        <div class="flex justify-center mb-6">
-          <div class="w-12 h-12 rounded-full bg-blush-100 border border-gold-300/70 flex items-center justify-center text-burgundy-700 shadow-inner">
-            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-              <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
-            </svg>
-          </div>
-        </div>
-
-        <h3 id="letterTitle" class="font-calligraphy text-3xl sm:text-4xl text-burgundy-800 text-center mb-6">رسالة من القلب</h3>
-
-        <div id="letterBody" class="font-serif text-xl sm:text-2xl text-burgundy-900/90 leading-[2.1] space-y-4 text-center sm:text-right">
-          <!-- Populated from CONFIG -->
-        </div>
-
-        <div class="mt-8 pt-6 border-t border-gold-300/40 flex flex-col sm:flex-row items-center justify-between gap-2">
-          <span class="text-sm text-burgundy-800/65" id="letterDate">إهداء خاص لأسماء</span>
-          <span class="font-calligraphy text-2xl text-burgundy-700" id="letterSignature">— بكل الحب</span>
-        </div>
+      <div class="letter-paper rounded-3xl p-7 sm:p-10 shadow-xl border border-gold-300/60">
+        <h3 class="font-calligraphy text-3xl sm:text-4xl text-burgundy-800 text-center mb-6">رسالة من القلب</h3>
+        <div id="letterBody" class="font-serif text-xl sm:text-2xl text-burgundy-900/90 leading-[2.1] space-y-4 text-center sm:text-right"></div>
       </div>
     </section>
 
-    <!-- ==========================================
-         4. Interactive Photo Gallery Grid
-         ========================================== -->
     <section class="px-4 py-10 max-w-5xl mx-auto fade-up">
-      <div class="text-center mb-8">
-        <h3 class="font-calligraphy text-4xl sm:text-5xl text-burgundy-800 mb-2">ألبوم ذكرياتنا</h3>
-        <p class="text-sm sm:text-base text-burgundy-800/75">اضغط على أي صورة لعرضها بالحجم الكامل</p>
-      </div>
-
-      <div id="galleryGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
-        <!-- Populated from CONFIG -->
-      </div>
+      <div id="galleryGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5"></div>
     </section>
-
-    <!-- Footer -->
-    <footer class="text-center px-4 pt-6 pb-8 text-sm text-burgundy-800/65 fade-up">
-      <p>صُنع بكل <span class="text-burgundy-600">❤</span> من أجل أسماء</p>
-    </footer>
   </main>
 
-  <!-- ==========================================
-       5. Lightbox Modal
-       ========================================== -->
-  <div id="lightbox" class="fixed inset-0 z-50 hidden items-center justify-center bg-burgundy-900/85 backdrop-blur-sm p-4 opacity-0" role="dialog" aria-modal="true" aria-label="عرض الصورة">
-    <button id="closeLightboxBtn" type="button" class="absolute top-5 left-5 w-11 h-11 rounded-full bg-white/15 hover:bg-white/25 text-white flex items-center justify-center transition cursor-pointer" aria-label="إغلاق">
-      <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-        <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/>
-      </svg>
-    </button>
-
+  <div id="lightbox" class="fixed inset-0 z-50 hidden items-center justify-center bg-burgundy-900/85 p-4">
+    <button id="closeLightboxBtn" type="button" class="absolute top-5 left-5 w-11 h-11 rounded-full bg-white/15 text-white flex items-center justify-center cursor-pointer">✕</button>
     <div class="max-w-3xl w-full flex flex-col items-center">
-      <img id="lightboxImg" src="" alt="" class="max-h-[75vh] w-auto rounded-2xl shadow-2xl border-2 border-gold-300/40 object-contain" />
-      <div class="mt-4 text-center px-4">
-        <p id="lightboxCaption" class="text-white font-medium text-base sm:text-lg"></p>
-        <p id="lightboxDate" class="text-gold-300 text-xs sm:text-sm mt-1"></p>
-      </div>
+      <img id="lightboxImg" src="" alt="" class="max-h-[75vh] w-auto rounded-2xl object-contain" />
+      <p id="lightboxCaption" class="text-white mt-3 text-lg"></p>
+      <p id="lightboxDate" class="text-gold-300 text-sm"></p>
     </div>
   </div>
 
-  <!-- ==========================================
-       6. Floating Music Player Bar
-       ========================================== -->
-  <div id="musicPlayerBar" class="fixed bottom-4 left-1/2 -translate-x-1/2 z-40 hidden w-[92vw] max-w-md bg-white/92 backdrop-blur-md border border-gold-300/60 shadow-xl shadow-burgundy-900/10 rounded-full px-4 py-2.5 items-center justify-between gap-3">
+  <div id="musicPlayerBar" class="fixed bottom-4 left-1/2 -translate-x-1/2 z-40 hidden w-[92vw] max-w-md bg-white/92 backdrop-blur-md border border-gold-300/60 shadow-xl rounded-full px-4 py-2.5 items-center justify-between gap-3">
     <div class="flex items-center gap-3 min-w-0">
-      <button id="playPauseBtn" type="button" class="w-10 h-10 shrink-0 rounded-full bg-gradient-to-l from-burgundy-800 to-burgundy-600 text-cream-50 flex items-center justify-center shadow-md hover:scale-105 active:scale-95 transition cursor-pointer" aria-label="تشغيل أو إيقاف الموسيقى">
-        <svg id="playIcon" class="w-5 h-5 mr-0.5" fill="currentColor" viewBox="0 0 24 24">
-          <path d="M8 5v14l11-7z"/>
-        </svg>
-        <svg id="pauseIcon" class="w-5 h-5 hidden" fill="currentColor" viewBox="0 0 24 24">
-          <path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/>
-        </svg>
+      <button id="playPauseBtn" type="button" class="w-10 h-10 shrink-0 rounded-full bg-gradient-to-l from-burgundy-800 to-burgundy-600 text-cream-50 flex items-center justify-center cursor-pointer" aria-label="تشغيل أو إيقاف الموسيقى">
+        <svg id="playIcon" class="w-5 h-5 mr-0.5" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+        <svg id="pauseIcon" class="w-5 h-5 hidden" fill="currentColor" viewBox="0 0 24 24"><path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/></svg>
       </button>
-
       <div class="min-w-0">
         <p id="songTitle" class="text-sm font-bold text-burgundy-800 truncate">أغنيتنا المفضلة</p>
         <p id="songSubtitle" class="text-xs text-burgundy-800/65 truncate">اضغط للتشغيل</p>
       </div>
     </div>
-
     <div id="eqBars" class="flex items-end gap-1 h-5 shrink-0 pl-1" aria-hidden="true">
-      <span class="eq-bar h-2"></span>
-      <span class="eq-bar h-3"></span>
-      <span class="eq-bar h-2"></span>
+      <span class="eq-bar h-2"></span><span class="eq-bar h-3"></span><span class="eq-bar h-2"></span>
     </div>
-
-    <audio id="bgAudio" loop preload="none"></audio>
+    <audio id="bgAudio" loop preload="metadata"></audio>
   </div>
 
-  <!-- ==========================================
-       JavaScript & Easy Customization CONFIG
-       ========================================== -->
   <script>
-    /**
-     * ============================================================
-     *  إعدادات التخصيص السهلة (عدّل كل شيء من هنا فقط)
-     * ============================================================
-     */
     const CONFIG = {
-      // اسم الحبيبة
-      recipientName: "أسماء"‚
-        
-      // تاريخ بداية التعارف (7 نوفمبر 2025)
+      recipientName: "أسماء",
       startDate: "2025-11-07T00:00:00",
-
-      // رابط ملف الصوت MP3 (اتركه فارغًا أو ضع رابط/اسم ملف مثل "song.mp3")
-      audioUrl:"video_to_mp3_1231_0908.mp3",
+      audioUrl: "video_to_mp3_1231_0908.mp3",
       songTitle: "أغنيتنا المفضلة",
+      letterText: [
+        "حبيبتي أسماء، منذ 7 نوفمبر 2025 وأيامي كلها أصبحت أجمل وأكثر دفئًا بوجودك في حياتي.",
+        "كل لحظة أشاركها معك تتحول إلى ذكرى غالية أحتفظ بها في قلبي. شكرًا لابتسامتك التي تضيء يومي.",
+        "أعدك أن أبقى دائمًا بجانبك، نصنع معًا المزيد من الذكريات الجميلة، ونكبر في الحب يومًا بعد يوم."
+      ],
+      galleryImages: [
+        { url: "https://placehold.co/800x600/ffe4ea/540e22?text=7+Nov+2025", caption: "بداية حكايتنا الجميلة", date: "7 نوفمبر 2025" },
+        { url: "https://placehold.co/800x600/f8ece0/540e22?text=Sweet+Moments", caption: "أجمل لحظاتنا معًا", date: "ديسمبر 2025" }
+      ]
+    };
 
-      // نص الرسالة الرومانسية (كل عنصر
+    const openingScreen = document.getElementById("openingScreen");
+    const mainContent = document.getElementById("mainContent");
+    const envelopeBox = document.getElementById("envelopeBox");
+    const waxSeal = document.getElementById("waxSeal");
+    const openGiftBtn = document.getElementById("openGiftBtn");
+    const musicPlayerBar = document.getElementById("musicPlayerBar");
 
-        const gallery = document.getElementById("galleryGrid");
-  if (gallery && Array.isArray(CONFIG.galleryImages)) {
-    CONFIG.galleryImages.forEach((item) => {
-      const card = document.createElement("div");
-      card.innerHTML = `<img src="${item.url}" alt="${item.caption}"><p>${item.caption}</p><span>${item.date}</span>`;
-      gallery.appendChild(card);
+    document.getElementById("songTitle").textContent = CONFIG.songTitle;
+
+    const letterBody = document.getElementById("letterBody");
+    CONFIG.letterText.forEach((pText) => {
+      const p = document.createElement("p");
+      p.textContent = pText;
+      letterBody.appendChild(p);
     });
-  }
 
-  const audio = document.getElementById("bgAudio");
-  const playBtn = document.getElementById("playPauseBtn");
-  const statusEl = document.getElementById("songSubtitle");
-  if (audio && CONFIG.audioUrl) audio.src = CONFIG.audioUrl;
-  if (playBtn && audio) {
+    const galleryGrid = document.getElementById("galleryGrid");
+    const lightbox = document.getElementById("lightbox");
+    const lightboxImg = document.getElementById("lightboxImg");
+    const lightboxCaption = document.getElementById("lightboxCaption");
+    const lightboxDate = document.getElementById("lightboxDate");
+
+    CONFIG.galleryImages.forEach((item) => {
+      const card = document.createElement("button");
+      card.type = "button";
+      card.className = "group rounded-2xl overflow-hidden bg-white shadow text-right cursor-pointer";
+      card.innerHTML = `<img src="${item.url}" alt="${item.caption}" class="w-full h-56 object-cover"><div class="p-3"><p class="font-bold text-burgundy-800">${item.caption}</p><p class="text-xs text-burgundy-800/65">${item.date}</p></div>`;
+      card.addEventListener("click", () => {
+        lightboxImg.src = item.url;
+        lightboxCaption.textContent = item.caption;
+        lightboxDate.textContent = item.date;
+        lightbox.classList.remove("hidden");
+        lightbox.classList.add("flex");
+      });
+      galleryGrid.appendChild(card);
+    });
+
+    document.getElementById("closeLightboxBtn").addEventListener("click", () => {
+      lightbox.classList.add("hidden");
+      lightbox.classList.remove("flex");
+    });
+
+    const audio = document.getElementById("bgAudio");
+    const playBtn = document.getElementById("playPauseBtn");
+    const playIcon = document.getElementById("playIcon");
+    const pauseIcon = document.getElementById("pauseIcon");
+    const statusEl = document.getElementById("songSubtitle");
+    const eqBars = document.getElementById("eqBars");
+
+    if (CONFIG.audioUrl) {
+      audio.src = encodeURI(CONFIG.audioUrl);
+    }
+
+    function openEnvelope() {
+      envelopeBox.classList.add("is-open");
+      setTimeout(() => {
+        openingScreen.classList.add("opacity-0");
+        setTimeout(() => {
+          openingScreen.classList.add("hidden");
+          mainContent.classList.remove("hidden");
+          musicPlayerBar.classList.remove("hidden");
+          musicPlayerBar.classList.add("flex");
+          document.querySelectorAll(".fade-up").forEach((el) => el.classList.add("visible"));
+        }, 500);
+      }, 650);
+    }
+
+    openGiftBtn.addEventListener("click", openEnvelope);
+    waxSeal.addEventListener("click", openEnvelope);
+    envelopeBox.addEventListener("keydown", (e) => {
+      if (e.key === "Enter" || e.key === " ") {
+        e.preventDefault();
+        openEnvelope();
+      }
+    });
+
     playBtn.addEventListener("click", async () => {
       try {
-        if (audio.paused) { await audio.play(); if (statusEl) statusEl.textContent = "قيد التشغيل الآن ♪"; }
-        else { audio.pause(); if (statusEl) statusEl.textContent = "متوقف مؤقتًا"; }
-      } catch { if (statusEl) statusEl.textContent = "تعذر تشغيل الملف الصوتي"; }
+        if (!CONFIG.audioUrl) {
+          statusEl.textContent = "لم يتم تحديد ملف صوتي";
+          return;
+        }
+        if (audio.paused) {
+          await audio.play();
+          playIcon.classList.add("hidden");
+          pauseIcon.classList.remove("hidden");
+          eqBars.classList.add("playing");
+          statusEl.textContent = "قيد التشغيل الآن ♪";
+        } else {
+          audio.pause();
+          playIcon.classList.remove("hidden");
+          pauseIcon.classList.add("hidden");
+          eqBars.classList.remove("playing");
+          statusEl.textContent = "متوقف مؤقتًا";
+        }
+      } catch {
+        statusEl.textContent = "تعذر تشغيل الملف الصوتي";
+      }
     });
-  }
-</script>
+
+    const startTime = new Date(CONFIG.startDate).getTime();
+    function updateCounter() {
+      const diff = Math.max(0, Date.now() - startTime);
+      const totalSeconds = Math.floor(diff / 1000);
+      const daysTotal = Math.floor(totalSeconds / 86400);
+      document.getElementById("countYears").textContent = Math.floor(daysTotal / 365);
+      document.getElementById("countMonths").textContent = Math.floor((daysTotal % 365) / 30);
+      document.getElementById("countDays").textContent = (daysTotal % 365) % 30;
+      document.getElementById("countHours").textContent = String(Math.floor((totalSeconds % 86400) / 3600)).padStart(2, "0");
+      document.getElementById("countMinutes").textContent = String(Math.floor((totalSeconds % 3600) / 60)).padStart(2, "0");
+      document.getElementById("countSeconds").textContent = String(totalSeconds % 60).padStart(2, "0");
+    }
+    updateCounter();
+    setInterval(updateCounter, 1000);
+  </script>
 </body>
 </html>
