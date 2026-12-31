@@ -501,4 +501,29 @@
       audioUrl:"video_to_mp3_1231_0908.mp3",
       songTitle: "أغنيتنا المفضلة",
 
-      // نص الرسالة الرومانسية (كل عنصر 
+      // نص الرسالة الرومانسية (كل عنصر
+
+        const gallery = document.getElementById("galleryGrid");
+  if (gallery && Array.isArray(CONFIG.galleryImages)) {
+    CONFIG.galleryImages.forEach((item) => {
+      const card = document.createElement("div");
+      card.innerHTML = `<img src="${item.url}" alt="${item.caption}"><p>${item.caption}</p><span>${item.date}</span>`;
+      gallery.appendChild(card);
+    });
+  }
+
+  const audio = document.getElementById("bgAudio");
+  const playBtn = document.getElementById("playPauseBtn");
+  const statusEl = document.getElementById("songSubtitle");
+  if (audio && CONFIG.audioUrl) audio.src = CONFIG.audioUrl;
+  if (playBtn && audio) {
+    playBtn.addEventListener("click", async () => {
+      try {
+        if (audio.paused) { await audio.play(); if (statusEl) statusEl.textContent = "قيد التشغيل الآن ♪"; }
+        else { audio.pause(); if (statusEl) statusEl.textContent = "متوقف مؤقتًا"; }
+      } catch { if (statusEl) statusEl.textContent = "تعذر تشغيل الملف الصوتي"; }
+    });
+  }
+</script>
+</body>
+</html>
